@@ -84,5 +84,5 @@ Este projeto é livre para uso e estudo.
 
 ## 👤 Autor
 
-Criado para fins educacionais e estudo.
+Lucas Medina Mourad
 
